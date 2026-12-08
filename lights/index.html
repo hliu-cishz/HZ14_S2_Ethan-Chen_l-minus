@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101019"><meta name="apple-mobile-web-app-capable" content="yes"><title>Light controls · Lüminus</title><link rel="stylesheet" href="lights.css"><script defer src="lights.js"></script></head>
+<body><header><a href="../index.html" aria-label="Lüminus product site">lüminus</a><span>App preview</span></header>
+<main><section class="visual" aria-label="Animated lamp preview"><div class="caption"><span>MY LAMP</span><h1 id="sceneName">Calm</h1></div><canvas class="studio-preview" width="1536" height="1024" aria-label="Lüminus in the studio with the selected lighting"></canvas><p class="live" role="status">Preview on</p></section>
+<section class="controls"><div class="title"><h2>Light controls</h2><button id="power" type="button" aria-label="Lamp power" aria-pressed="true">⏻</button></div>
+<fieldset><legend>Choose a mood</legend><div id="scenes"></div></fieldset>
+<fieldset><legend>Mix your colours</legend><div class="mix"><label><input type="color" id="liquid" value="#2445db">Liquid</label><label><input type="color" id="wax" value="#8c3fce">Wax</label></div></fieldset>
+<label class="brightness" for="level">Brightness <output id="amount" for="level">85%</output></label><input id="level" type="range" min="5" max="100" value="85">
+<fieldset class="timer"><legend>Sleep timer</legend>
+<label for="duration">Turn the lamp off after</label>
+<div class="timer-controls"><select id="duration"><option value="10">10 seconds · Demo</option><option value="300">5 minutes</option><option value="900" selected>15 minutes</option><option value="1800">30 minutes</option><option value="3600">1 hour</option></select><button type="button" id="startTimer">Start timer</button><button type="button" id="cancelTimer" hidden>Cancel</button></div>
+<p id="timerMessage" role="status"></p><output id="remaining" role="timer" aria-live="off" hidden></output>
+</fieldset></section></main></body></html>
